@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bulla, revista de cultura y política</title>
+<meta name="description" content="Bulla: historias, audio y juegos sobre cultura y política.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="cabecera">
+<a class="logo" href="#inicio">bulla</a>
+<nav class="menu" aria-label="Secciones">
+<a class="btn" href="#archivo" data-filtro="cultura">Cultura</a>
+<a class="btn" href="#archivo" data-filtro="politica">Política</a>
+<a class="btn" href="#archivo" data-filtro="datos">Datos</a>
+<a class="btn" href="#escuchar">Audio</a>
+<a class="btn" href="#juego">Juegos</a>
+</nav>
+<div class="cabecera-acciones">
+<a class="btn btn-chico" href="cuenta.html">Mi cuenta</a>
+<a class="btn btn-claro btn-chico" href="#boletin">Suscribirse</a>
+</div>
+</header>
+
+<main id="inicio">
+<section class="apertura">
+<article class="card especial">
+<div class="especial-texto">
+<span class="etiqueta">ESPECIAL</span>
+<div class="especial-cuerpo">
+<h1>el ruido también vota</h1>
+<p>Cacerolas, arengas y parlantes: un recorrido sonoro por la protesta en la calle.</p>
+<button id="sonar" class="btn btn-oscuro" type="button" aria-pressed="false">Subir el volumen</button>
+</div>
+</div>
+<div class="especial-dibujo">
+<svg viewBox="0 0 420 540" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustración: un megáfono sobre una multitud">
+<g id="ondas" class="w" fill="none" stroke="var(--negro)" stroke-width="16" stroke-linecap="round"><path d="M126 96a130 130 0 0 0 0 190"></path><path d="M88 58a184 184 0 0 0 0 266"></path><path d="M50 20a238 238 0 0 0 0 342"></path></g>
+<path d="M150 92 L330 150 V236 L150 294 Z" fill="var(--negro)"></path>
+<ellipse cx="150" cy="193" rx="30" ry="101" fill="var(--hueso)" stroke="var(--negro)" stroke-width="8"></ellipse>
+<ellipse class="v" cx="150" cy="193" rx="13" ry="44" fill="var(--negro)"></ellipse>
+<rect x="326" y="142" width="48" height="102" rx="18" fill="var(--negro)" stroke="var(--hueso)" stroke-width="6"></rect>
+<path d="M250 262 l44 -14 l20 92 a22 22 0 0 1 -43 10 z" fill="var(--negro)"></path>
+<path d="M262 556 L276 352 q4 -24 28 -22 q26 2 28 26 L352 556 Z" fill="var(--hueso-oscuro)" stroke="var(--negro)" stroke-width="8"></path>
+<g fill="var(--negro)"><circle cx="30" cy="478" r="34"></circle><circle cx="190" cy="484" r="34"></circle><circle cx="392" cy="474" r="36"></circle><path d="M-22 540a52 40 0 0 1 104 0z"></path><path d="M138 540a52 38 0 0 1 104 0z"></path><path d="M338 540a54 44 0 0 1 108 0z"></path></g>
+<g fill="var(--hueso-oscuro)" stroke="var(--negro)" stroke-width="8"><path d="M56 556a54 60 0 0 1 108 0z"></path><circle cx="110" cy="462" r="36"></circle></g>
+<g fill="var(--negro)"><circle cx="98" cy="458" r="4"></circle><circle cx="122" cy="458" r="4"></circle><ellipse cx="110" cy="476" rx="8" ry="10"></ellipse></g>
+</svg>
+</div>
+</article>
+
+<aside class="audio" id="escuchar">
+<h2>para escuchar</h2>
+<a class="card pronto episodio" href="#escuchar">
+<svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><rect class="bg" width="84" height="84" fill="var(--negro)"></rect><circle cx="42" cy="42" r="28" fill="var(--hueso)"></circle><circle cx="42" cy="42" r="10" fill="var(--negro)"></circle></svg>
+<span class="episodio-texto"><span class="episodio-seccion">CULTURA</span><span class="episodio-titulo">La salsa como crónica de barrio</span></span>
+</a>
+<a class="card pronto episodio" href="#escuchar">
+<svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><rect class="bg" width="84" height="84" fill="var(--negro)"></rect><path d="M14 70V34l28-18 28 18v36z" fill="var(--hueso)"></path><path d="M34 70V50h16v20z" fill="var(--negro)"></path></svg>
+<span class="episodio-texto"><span class="episodio-seccion">POLÍTICA</span><span class="episodio-titulo">¿Quién decide en una junta de vecinos?</span></span>
+</a>
+<a class="card pronto episodio" href="#escuchar">
+<svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><rect class="bg" width="84" height="84" fill="var(--negro)"></rect><rect x="18" y="14" width="48" height="56" rx="4" fill="var(--hueso)"></rect><path d="M27 28h30M27 40h30M27 52h18" stroke="var(--negro)" stroke-width="5"></path></svg>
+<span class="episodio-texto"><span class="episodio-seccion">LIBROS</span><span class="episodio-titulo">Novelas que incomodaron al poder</span></span>
+</a>
+<a class="btn pronto btn-borde" href="#escuchar">Todos los episodios</a>
+</aside>
+</section>
+
+<section class="archivo" id="archivo">
+<h2 class="titulo-gigante">historias</h2>
+<div class="filtros" role="group" aria-label="Filtrar historias">
+<button class="btn chip" type="button" data-filtro="todo" aria-pressed="true">Todo</button>
+<button class="btn chip" type="button" data-filtro="cultura" aria-pressed="false">Cultura</button>
+<button class="btn chip" type="button" data-filtro="politica" aria-pressed="false">Política</button>
+<button class="btn chip" type="button" data-filtro="datos" aria-pressed="false">Datos</button>
+</div>
+
+<div id="lista" class="wipe rejilla">
+<article class="card historia" data-cat="politica">
+<div class="ficha"><span>#06</span><span>POLÍTICA</span></div>
+<svg viewBox="0 0 380 300" aria-hidden="true"><rect width="380" height="300" fill="var(--hueso-oscuro)"></rect><g transform="rotate(-9 190 90)"><rect x="136" y="26" width="108" height="130" fill="var(--hueso)"></rect><path class="w" d="M160 66l20 20 40-42" fill="none" stroke="var(--negro)" stroke-width="13"></path></g><rect class="v" x="80" y="140" width="220" height="130" rx="10" fill="var(--negro)"></rect></svg>
+<h3><a class="t" href="historias/anatomia-de-un-voto.html">anatomía de un voto</a></h3>
+<p>Sigue una papeleta desde la imprenta hasta el conteo final.</p>
+</article>
+<article class="card historia" data-cat="cultura">
+<div class="ficha"><span>#05</span><span>CULTURA</span></div>
+<svg viewBox="0 0 380 300" aria-hidden="true"><rect class="bg" width="380" height="300" fill="var(--negro)"></rect><path d="M70 210V70h240v140z" fill="var(--hueso)"></path><path d="M92 190V92h70v98zM182 190v-60h50v60zM250 150V92h40v58z" fill="var(--negro)"></path><path d="M112 175l24-60 20 60z" fill="var(--hueso-oscuro)"></path><circle cx="207" cy="160" r="15" fill="var(--hueso)"></circle><rect y="210" width="380" height="8" fill="var(--hueso)"></rect><path d="M322 300V160l30-18v158z" fill="var(--hueso-oscuro)"></path></svg>
+<h3><a class="t" href="historias/muros-que-contestan.html">muros que contestan</a></h3>
+<p>Un paseo por los murales que discuten entre sí en la misma cuadra.</p>
+</article>
+<article class="card historia" data-cat="datos">
+<div class="ficha"><span>#04</span><span>DATOS</span></div>
+<svg viewBox="0 0 380 300" aria-hidden="true"><rect width="380" height="300" fill="var(--hueso-oscuro)"></rect><g fill="none" stroke-width="26"><path d="M50 250a140 140 0 0 1 280 0" stroke="var(--negro)"></path><path d="M88 250a102 102 0 0 1 204 0" stroke="var(--hueso)"></path><path class="w" d="M126 250a64 64 0 0 1 128 0" stroke="var(--negro)"></path></g><circle class="v" cx="190" cy="246" r="24" fill="var(--negro)"></circle></svg>
+<h3><a class="t" href="historias/quien-habla-en-el-congreso.html">quién habla en el congreso</a></h3>
+<p>Explora los debates palabra por palabra y busca a tu representante.</p>
+</article>
+<article class="card historia" data-cat="cultura">
+<div class="ficha"><span>#03</span><span>CULTURA</span></div>
+<svg viewBox="0 0 380 300" aria-hidden="true"><rect class="bg" width="380" height="300" fill="var(--negro)"></rect><circle cx="150" cy="150" r="106" fill="var(--hueso)"></circle><g fill="none" stroke="var(--negro)" stroke-width="3"><circle cx="150" cy="150" r="86"></circle><circle cx="150" cy="150" r="68"></circle></g><circle cx="150" cy="150" r="40" fill="var(--negro)"></circle><circle cx="150" cy="150" r="8" fill="var(--hueso)"></circle><path d="M322 44v130l-88 44" fill="none" stroke="var(--hueso-oscuro)" stroke-width="14" stroke-linejoin="round"></path><circle cx="322" cy="44" r="20" fill="var(--hueso-oscuro)"></circle></svg>
+<h3><a class="t" href="historias/el-lado-b-del-himno.html">el lado b del himno</a></h3>
+<p>Qué cantamos cuando decimos que cantamos lo mismo.</p>
+</article>
+<article class="card historia" data-cat="datos">
+<div class="ficha"><span>#02</span><span>DATOS</span></div>
+<svg viewBox="0 0 380 300" aria-hidden="true"><rect width="380" height="300" fill="var(--hueso-oscuro)"></rect><path d="M50 250L120 60l90 60 120-80-30 200z" fill="none" stroke="var(--negro)" stroke-width="8" stroke-linejoin="round"></path><g class="v" fill="var(--negro)"><circle cx="50" cy="250" r="20"></circle><circle cx="210" cy="120" r="30"></circle><circle cx="300" cy="240" r="24"></circle></g><g fill="var(--hueso)" stroke="var(--negro)" stroke-width="8"><circle cx="120" cy="60" r="26"></circle><circle cx="330" cy="40" r="18"></circle></g></svg>
+<h3><a class="t" href="historias/la-ciudad-en-cinco-buses.html">la ciudad en cinco buses</a></h3>
+<p>Cinco rutas, cinco horas de salida y una misma pregunta.</p>
+</article>
+<article class="card historia" data-cat="politica">
+<div class="ficha"><span>#01</span><span>POLÍTICA</span></div>
+<svg viewBox="0 0 380 300" aria-hidden="true"><rect class="bg" width="380" height="300" fill="var(--negro)"></rect><path d="M60 120h260L190 40z" fill="var(--hueso)"></path><g fill="var(--hueso)"><rect x="80" y="134" width="30" height="100"></rect><rect x="143" y="134" width="30" height="100"></rect><rect x="270" y="134" width="30" height="100"></rect></g><rect x="207" y="134" width="30" height="100" fill="var(--hueso-oscuro)" transform="rotate(14 222 234)"></rect><rect x="56" y="240" width="268" height="24" fill="var(--hueso)"></rect></svg>
+<h3><a class="t" href="historias/instrucciones-para-leer-una-ley.html">instrucciones para leer una ley</a></h3>
+<p>Artículo, parágrafo, inciso: dónde se esconde lo importante.</p>
+</article>
+</div>
+</section>
+
+<section class="juego" id="juego">
+<div id="panel">
+<div class="juego-columna">
+<span class="juego-rotulo">JUEGO: ADIVINA EL AÑO</span>
+<h2>¿cuándo votaron por primera vez las colombianas en todo el país?</h2>
+</div>
+<div class="juego-columna">
+<div id="numero" aria-hidden="true">1930</div>
+<label for="anio">Mueve la barra y elige un año</label>
+<input id="anio" type="range" min="1900" max="2000" step="1" value="1930">
+<div class="ficha"><span>1900</span><span>2000</span></div>
+<button id="ver" class="btn btn-claro btn-grande" type="button">Ver respuesta</button>
+<p id="respuesta" aria-live="polite"></p>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="pie" id="boletin">
+<h2>haz bulla con nosotros</h2>
+<div class="boletin">
+<label for="correo">Una historia nueva en tu correo</label>
+<form id="alta" novalidate>
+<input id="correo" autocomplete="email" type="email" placeholder="tu@correo.com">
+<button class="btn btn-claro btn-grande" type="submit">Suscribirme</button>
+</form>
+<p id="aviso" role="status"></p>
+</div>
+<p class="nota">Edición de muestra: nombre, titulares e ilustraciones son de ejemplo.</p>
+</footer>
+<div id="pronto" role="status"></div>
+<script src="api.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>

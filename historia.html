@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Historia | Bulla</title>
+<meta name="description" content="Historia de Bulla, revista de cultura y política.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="cabecera">
+<a class="logo" href="index.html">bulla</a>
+<nav class="menu" aria-label="Secciones">
+<a class="btn" href="index.html?filtro=cultura#archivo">Cultura</a>
+<a class="btn" href="index.html?filtro=politica#archivo">Política</a>
+<a class="btn" href="index.html?filtro=datos#archivo">Datos</a>
+<a class="btn" href="index.html#escuchar">Audio</a>
+<a class="btn" href="index.html#juego">Juegos</a>
+</nav>
+<div class="cabecera-acciones">
+<a class="btn btn-chico" href="cuenta.html">Mi cuenta</a>
+<a class="btn btn-claro btn-chico" href="#boletin">Suscribirse</a>
+</div>
+</header>
+
+<main>
+<article class="articulo" id="historia"><p role="status">Cargando la historia…</p></article>
+<section class="seguir" id="seguir" hidden>
+<h2>sigue leyendo</h2>
+<div class="rejilla"></div>
+</section>
+</main>
+
+<footer class="pie" id="boletin">
+<h2>haz bulla con nosotros</h2>
+<div class="boletin">
+<label for="correo">Una historia nueva en tu correo</label>
+<form id="alta" novalidate>
+<input id="correo" autocomplete="email" type="email" placeholder="tu@correo.com">
+<button class="btn btn-claro btn-grande" type="submit">Suscribirme</button>
+</form>
+<p id="aviso" role="status"></p>
+</div>
+<p class="nota">Edición de muestra: nombre, titulares e ilustraciones son de ejemplo.</p>
+</footer>
+<div id="pronto" role="status"></div>
+<script src="api.js" defer></script>
+<script src="script.js" defer></script>
+<script src="historia.js" defer></script>
+</body>
+</html>

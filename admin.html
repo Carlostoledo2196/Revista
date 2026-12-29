@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin | Bulla</title>
+<meta name="description" content="Panel de administración de Bulla.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="cabecera">
+<a class="logo" href="index.html">bulla</a>
+<nav class="menu" aria-label="Secciones">
+<a class="btn" href="index.html?filtro=cultura#archivo">Cultura</a>
+<a class="btn" href="index.html?filtro=politica#archivo">Política</a>
+<a class="btn" href="index.html?filtro=datos#archivo">Datos</a>
+<a class="btn" href="index.html#escuchar">Audio</a>
+<a class="btn" href="index.html#juego">Juegos</a>
+</nav>
+<div class="cabecera-acciones">
+<a class="btn btn-chico" href="cuenta.html">Mi cuenta</a>
+<a class="btn btn-claro btn-chico" href="#boletin">Suscribirse</a>
+</div>
+</header>
+
+<main class="articulo">
+<h1>panel</h1>
+<p id="mensaje" class="mensaje" role="status">Cargando…</p>
+<div id="panel-admin" hidden>
+<div class="filtros" role="group" aria-label="Partes del panel">
+<button class="btn chip" type="button" data-parte="historias" aria-pressed="true">Historias</button>
+<button class="btn chip" type="button" data-parte="usuarios" aria-pressed="false">Usuarios</button>
+<button class="btn chip" type="button" data-parte="suscriptores" aria-pressed="false">Boletín</button>
+</div>
+
+<section id="parte-historias">
+<button id="nueva" class="btn btn-oscuro" type="button">Nueva historia</button>
+<ul id="lista-historias" class="filas"></ul>
+</section>
+
+<form id="editor" class="formulario ancho" hidden novalidate>
+<h2 id="editor-titulo">nueva historia</h2>
+<div class="campo"><label for="h-titulo">Título</label><input id="h-titulo" name="titulo" maxlength="200" required></div>
+<div class="en-linea">
+<div class="campo"><label for="h-seccion">Sección</label><select id="h-seccion" name="seccion"></select></div>
+<div class="campo"><label for="h-numero">Número</label><input id="h-numero" name="numero" type="number" min="1" step="1" aria-describedby="h-numero-ayuda"><span class="ayuda" id="h-numero-ayuda">Vacío: el siguiente.</span></div>
+<div class="campo"><label for="h-slug">Dirección</label><input id="h-slug" name="slug" maxlength="120" aria-describedby="h-slug-ayuda"><span class="ayuda" id="h-slug-ayuda">Vacío: sale del título.</span></div>
+</div>
+<div class="campo"><label for="h-bajada">Bajada</label><textarea id="h-bajada" name="bajada" rows="2" maxlength="400"></textarea></div>
+<div class="campo"><label for="h-autoria">Autoría</label><input id="h-autoria" name="autoria" maxlength="200"></div>
+<div class="campo"><label for="h-cuerpo">Texto</label><textarea id="h-cuerpo" name="cuerpo" rows="18" aria-describedby="h-cuerpo-ayuda"></textarea>
+<span class="ayuda" id="h-cuerpo-ayuda">Deja una línea vacía entre párrafos. Empieza con ## para un subtítulo y con &gt; para una cita. Enlaces: [texto](https://…)</span></div>
+<div class="campo"><label for="h-fuentes">Fuentes y créditos</label><textarea id="h-fuentes" name="fuentes" rows="4"></textarea></div>
+<div class="campo"><label for="h-imagen">Imagen principal</label><input id="h-imagen" type="file" accept="image/jpeg,image/png,image/webp" aria-describedby="h-imagen-ayuda"><span class="ayuda" id="h-imagen-ayuda">JPG, PNG o WebP, hasta 5 MB. Proporción ideal: 380 × 300.</span>
+<img id="h-vista" class="vista" alt="Imagen principal actual" hidden><button id="h-quitar" class="btn chip" type="button" hidden>Quitar imagen</button></div>
+<div class="campo"><label for="h-alt">Descripción de la imagen</label><input id="h-alt" name="imagen_alt" maxlength="300" aria-describedby="h-alt-ayuda"><span class="ayuda" id="h-alt-ayuda">Para quienes no pueden verla.</span></div>
+<p id="editor-mensaje" class="mensaje" role="alert"></p>
+<div class="acciones">
+<button class="btn btn-oscuro btn-grande" type="submit" data-estado="publicada">Publicar</button>
+<button class="btn chip" type="submit" data-estado="borrador">Guardar borrador</button>
+<button id="cancelar" class="btn chip" type="button">Volver sin guardar</button>
+</div>
+</form>
+
+<section id="parte-usuarios" hidden>
+<ul id="lista-usuarios" class="filas"></ul>
+</section>
+<section id="parte-suscriptores" hidden>
+<button id="descargar" class="btn btn-oscuro" type="button">Descargar lista</button>
+<ul id="lista-suscriptores" class="filas"></ul>
+</section>
+</div>
+</main>
+
+<footer class="pie" id="boletin">
+<h2>haz bulla con nosotros</h2>
+<div class="boletin">
+<label for="correo">Una historia nueva en tu correo</label>
+<form id="alta" novalidate>
+<input id="correo" autocomplete="email" type="email" placeholder="tu@correo.com">
+<button class="btn btn-claro btn-grande" type="submit">Suscribirme</button>
+</form>
+<p id="aviso" role="status"></p>
+</div>
+<p class="nota">Edición de muestra: nombre, titulares e ilustraciones son de ejemplo.</p>
+</footer>
+<div id="pronto" role="status"></div>
+<script src="api.js" defer></script>
+<script src="script.js" defer></script>
+<script src="admin.js" defer></script>
+</body>
+</html>
